@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   pod-reloader:
   - apiVersion: v2
+    appVersion: v0.1.117
+    created: "2026-12-21T07:30:20.388866194Z"
+    description: A Helm chart for https://github.com/sap/pod-reloader
+    digest: 32415c6b9444af8fb552f24b8e079b81e4c86213f96799608fb69005ddbc2165
+    name: pod-reloader
+    type: application
+    urls:
+    - https://github.com/SAP/pod-reloader-helm/releases/download/0.1.111/pod-reloader-0.1.111.tgz
+    version: 0.1.111
+  - apiVersion: v2
     appVersion: v0.1.116
     created: "2026-12-14T07:32:28.873696728Z"
     description: A Helm chart for https://github.com/sap/pod-reloader
@@ -1111,4 +1121,4 @@ entries:
     urls:
     - https://github.com/SAP/pod-reloader-helm/releases/download/0.1.0/pod-reloader-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-14T07:32:28.873190217Z"
+generated: "2026-12-21T07:30:20.388380018Z"
